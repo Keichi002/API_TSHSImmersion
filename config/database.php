@@ -14,9 +14,9 @@ if (!defined('DB_NAME')) define('DB_NAME', 'tshs_portal');
 if (!defined('DB_USER')) define('DB_USER', 'root');
 if (!defined('DB_PASS')) define('DB_PASS', '');
 
-// CORS origin — falls back to localhost if .env.php not loaded
+// CORS origin — falls back to production frontend domain if .env.php not loaded
 if (!defined('CORS_ORIGIN')) {
-    define('CORS_ORIGIN', 'http://localhost');
+    define('CORS_ORIGIN', 'https://tshsimmersion.site,https://www.tshsimmersion.site');
 }
 
 function apiBaseDir(): string

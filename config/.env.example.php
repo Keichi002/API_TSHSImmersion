@@ -29,7 +29,7 @@ define('SETUP_TOKEN', 'change-me-to-something-long-and-random');
 // Allowed CORS origin(s) for separated web/api deployment.
 // Supports a single origin or comma-separated list, e.g.:
 //   define('CORS_ORIGIN', 'https://portal.yourdomain.edu.ph,https://www.portal.yourdomain.edu.ph');
-define('CORS_ORIGIN', 'http://localhost');
+define('CORS_ORIGIN', 'https://tshsimmersion.site,https://www.tshsimmersion.site');
 
 // Public URL of the deployed `web/index.html` (used in credential emails)
-// define('PORTAL_URL', 'https://portal.yourdomain.edu.ph/index.html');
+// define('PORTAL_URL', 'https://tshsimmersion.site/index.html');
